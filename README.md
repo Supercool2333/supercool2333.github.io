@@ -35,7 +35,7 @@ chengqinのポートフォリオ
       </tr>
       <tr>
         <th>資格・免許</th>
-        <td>日本語N1。JI、英検２級</td>
+        <td>日本語N1,JI、医療通訳２級、美容医療通訳２級、運転免許</td>
       </tr>
     </table>
     <h3>Works</h3>
