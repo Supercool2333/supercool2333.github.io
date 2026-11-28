@@ -57,25 +57,24 @@ chengqinのポートフォリオ
     <h3>Contact</h3>
     <p>SNS:chengqin33</p>
     <ul>
-      <li><a href="mailto:name@example.com">Mail</a></li>
-      <li><a href="https://twitter.com/n_yobikou">X(旧 Twitter)</a></li>
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="mailto:chengqin33@yahoo.co.jp">Mail</a></li>
+  
     </ul>
 
     <h3>History</h3>
     <p>学歴、職歴、アルバイト、インターン経験など。</p>
     <table>
       <tr>
-        <th>2019 年</th>
-        <td><a href="https://dwango.co.jp/">株式会社ドワンゴ</a> 入社</td>
+        <th>2008 年</th>
+        <td><a href="https://dwango.co.jp/">JTB</a> 入社</td>
       </tr>
       <tr>
-        <th>2018 年</th>
-        <td>学校法人角川ドワンゴ学園 <a href="https://nnn.ed.jp/">N高等学校</a> 卒業</td>
+        <th>2012年</th>
+        <td>jinko.japan</td>
       </tr>
       <tr>
-        <th>20XX 年</th>
-        <td>表彰、受賞歴、メディア掲載記事などあれば</td>
+        <th>2023年</th>
+        <td>DMM.com</td>
       </tr>
     </table>
   </body>
