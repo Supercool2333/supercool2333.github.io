@@ -41,18 +41,7 @@ chengqinのポートフォリオ
     </table>
     <h3>Works</h3>
     <p>旅行関連仕事8年、新エネルギー業界8年（在職中）</p>
-    <ul>
-      <li><a href="https://github.com/">GitHub</a></li>
-      <li><a href="https://qiita.com/">Qiita</a></li>
-      <li><a href="https://zenn.dev/">Zenn</a></li>
-      <li>
-        作った作品
-        <ul>
-          <li><a href="https://example.com/">作品 1</a></li>
-          <li><a href="https://example.com/">作品 2</a></li>
-        </ul>
-      </li>
-    </ul>
+    
 
     <h3>Contact</h3>
     <p>SNS:chengqin33</p>
